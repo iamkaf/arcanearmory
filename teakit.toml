@@ -23,6 +23,23 @@ configureOnDemand = false
 # Superflat has no ores, and the world generation tests need real terrain.
 "teakit.worldType" = "normal"
 
+[nodes."26.4-fabric"]
+loader = "fabric"
+minecraft = "26.4"
+tasks = [":fabric:26.4:runClient"]
+gameDirectory = "fabric/versions/26.4/runs/client"
+
+[nodes."26.4-neoforge"]
+loader = "neoforge"
+minecraft = "26.4"
+tasks = [":neoforge:26.4:runClient"]
+gameDirectory = "neoforge/versions/26.4/run"
+
+[nodes."26.4-neoforge".environment]
+GLFW_PLATFORM = "x11"
+XDG_SESSION_TYPE = "x11"
+WAYLAND_DISPLAY = ""
+
 [nodes."26.3-fabric"]
 loader = "fabric"
 minecraft = "26.3"

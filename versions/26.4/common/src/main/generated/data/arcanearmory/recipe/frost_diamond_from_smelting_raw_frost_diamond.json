@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "cookingtime": 200,
+  "experience": 0.45,
+  "group": "frost_diamond",
+  "ingredient": "arcanearmory:raw_frost_diamond",
+  "result": {
+    "id": "arcanearmory:frost_diamond"
+  }
+}
