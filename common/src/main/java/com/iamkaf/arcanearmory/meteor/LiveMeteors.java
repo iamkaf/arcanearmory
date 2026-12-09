@@ -9,6 +9,8 @@ import com.iamkaf.amber.api.event.v1.events.common.ServerTickEvents;
 import com.iamkaf.amber.api.event.v1.events.common.WorldEvents;
 import com.iamkaf.arcanearmory.ArcaneArmoryConstants;
 import com.mojang.brigadier.builder.LiteralArgumentBuilder;
+//? if >=26.4
+/*import net.minecraft.commands.CommandPermissionLevels;*/
 import net.minecraft.commands.CommandSourceStack;
 import net.minecraft.commands.Commands;
 import net.minecraft.commands.arguments.coordinates.BlockPosArgument;
@@ -90,6 +92,9 @@ final class LiveMeteors {
 
     private static LiteralArgumentBuilder<CommandSourceStack> command() {
         return Commands.literal(ArcaneArmoryConstants.MOD_ID)
+                //? if >=26.4
+                /*.requires(Commands.hasPermission(CommandPermissionLevels.LEVEL_GAMEMASTERS))*/
+                //? if <26.4
                 .requires(Commands.hasPermission(Commands.LEVEL_GAMEMASTERS))
                 .then(Commands.literal("meteor")
                         .executes(context -> callDown(context.getSource(), Optional.empty()))

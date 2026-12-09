@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:blasting",
+  "cookingtime": 100,
+  "experience": 0.45,
+  "group": "titanium",
+  "ingredient": "arcanearmory:titanium_ore",
+  "result": {
+    "id": "arcanearmory:titanium_ingot"
+  }
+}
